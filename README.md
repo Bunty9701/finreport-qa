@@ -1,3 +1,6 @@
+# FinReport QA
+
+A Python tool that searches financial reports for relevant passages, cites the source file and paragraph, and says when it can’t find enough evidence. The current version uses keyword matching and runs without an API key or extra packages.
 ## Quick start
 
 From the repository folder, run:
